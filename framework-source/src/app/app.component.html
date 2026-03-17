@@ -1,0 +1,33 @@
+<main style="font-family: system-ui; max-width: 960px; margin: 40px auto; padding: 16px">
+  <h1>MyFormConnect — Angular example</h1>
+
+  <p>
+    <a [href]="mfcHome" target="_blank" rel="noreferrer">MyFormConnect</a> ·
+    <a [href]="mfcDocs" target="_blank" rel="noreferrer">Docs</a> ·
+    <a [href]="mfcGettingStarted" target="_blank" rel="noreferrer">Getting started</a> ·
+    <a [href]="mfcSignup" target="_blank" rel="noreferrer">Signup</a>
+  </p>
+
+  <section style="display: grid; gap: 16px; grid-template-columns: 1fr 1fr">
+    <div style="border: 1px solid #ddd; border-radius: 12px; padding: 16px">
+      <h2>Contact Us</h2>
+      <form method="POST" [attr.action]="contactAction">
+        <label>Full name <input name="name" required /></label><br />
+        <label>Email <input name="email" type="email" required /></label><br />
+        <label>Message <textarea name="message" required></textarea></label><br />
+        <button type="submit">Send</button>
+      </form>
+    </div>
+
+    <div style="border: 1px solid #ddd; border-radius: 12px; padding: 16px">
+      <h2>Lead / Inquiry</h2>
+      <form method="POST" [attr.action]="leadAction">
+        <label>Company <input name="company" required /></label><br />
+        <label>Work email <input name="email" type="email" required /></label><br />
+        <label>Project details <textarea name="details" required></textarea></label><br />
+        <button type="submit">Submit inquiry</button>
+      </form>
+    </div>
+  </section>
+</main>
+

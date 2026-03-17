@@ -6,6 +6,7 @@ Working **MyFormConnect** integration example for **Angular (Node 24 LTS)**.
 - **Docs**: https://myformconnect.io/docs
 - **Getting started**: https://myformconnect.io/docs/getting-started
 - **Create free account**: https://myformconnect.io/users/sign_up
+- **Angular docs**: https://angular.dev/
 
 ## What this repo shows
 
@@ -33,6 +34,10 @@ Official reference: https://myformconnect.io/docs/getting-started
 
 - Open `index.html` directly, or serve the folder using any static server.
 - For localhost testing, enable **Allow Local Development** in your MyFormConnect Form Settings (then disable it before production).
+
+## Angular (framework source)
+
+See `framework-source/` for an Angular-style implementation example.
 
 ## GitHub Pages
 
