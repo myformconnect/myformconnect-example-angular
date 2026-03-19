@@ -1,0 +1,85 @@
+<div class="wrap">
+  <header>
+    <div class="brand">
+      <h1>MyFormConnect — Angular example</h1>
+      <p>Serverless form backend for developers. No server required.</p>
+    </div>
+    <div class="links">
+      <a [href]="mfcHome" target="_blank" rel="noreferrer" class="pill">MyFormConnect</a>
+      <a [href]="mfcDocs" target="_blank" rel="noreferrer" class="pill">Docs</a>
+      <a [href]="mfcGettingStarted" target="_blank" rel="noreferrer" class="pill">Getting started</a>
+      <a [href]="mfcSignup" target="_blank" rel="noreferrer" class="pill primary">Create free account</a>
+    </div>
+  </header>
+
+  <div class="grid">
+    <div class="card">
+      <h2>Contact Us Form</h2>
+      <p>Basic contact form with name, email, and message fields.</p>
+      
+      <div class="note">
+        Replace <code>YOUR_CONTACT_FORM_UUID</code> with your actual Form UUID from your MyFormConnect dashboard.
+      </div>
+
+      <form method="POST" [attr.action]="contactAction">
+        <div>
+          <label for="contact-name">Full name</label>
+          <input id="contact-name" name="name" type="text" required />
+        </div>
+        
+        <div>
+          <label for="contact-email">Email address</label>
+          <input id="contact-email" name="email" type="email" required />
+        </div>
+        
+        <div>
+          <label for="contact-message">Message</label>
+          <textarea id="contact-message" name="message" required placeholder="How can we help you?"></textarea>
+        </div>
+        
+        <div class="actions">
+          <button type="submit">Send message</button>
+        </div>
+      </form>
+    </div>
+
+    <div class="card">
+      <h2>Lead / Inquiry Form</h2>
+      <p>Sales-focused form for capturing business inquiries.</p>
+      
+      <div class="note">
+        Replace <code>YOUR_LEAD_FORM_UUID</code> with your actual Form UUID from your MyFormConnect dashboard.
+      </div>
+
+      <form method="POST" [attr.action]="leadAction">
+        <div class="row">
+          <div>
+            <label for="lead-company">Company</label>
+            <input id="lead-company" name="company" type="text" required />
+          </div>
+          
+          <div>
+            <label for="lead-email">Work email</label>
+            <input id="lead-email" name="email" type="email" required />
+          </div>
+        </div>
+        
+        <div>
+          <label for="lead-details">Project details</label>
+          <textarea id="lead-details" name="details" required placeholder="Tell us about your project..."></textarea>
+        </div>
+        
+        <div class="actions">
+          <button type="submit">Submit inquiry</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <footer>
+    <p>
+      Learn more: 
+      <a [href]="mfcGettingStarted" target="_blank" rel="noreferrer">MyFormConnect Getting Started Guide</a>
+    </p>
+  </footer>
+</div>

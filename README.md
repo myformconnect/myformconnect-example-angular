@@ -1,6 +1,6 @@
 # myformconnect-example-angular
 
-Working **MyFormConnect** integration example for **Angular (Node 24 LTS)**.
+Working **MyFormConnect** integration example for **Angular** with a real runnable project in `app/`.
 
 - **MyFormConnect**: https://myformconnect.io/
 - **Docs**: https://myformconnect.io/docs
@@ -24,20 +24,28 @@ Both forms submit via standard HTML POST to:
 2. Add your domain in the dashboard (example: `https://mywebsite.com`)
 3. Create two forms (recommended: “Only API” as a good default per docs)
 4. Copy each form’s **Form UUID**
-5. Replace the placeholders in `index.html`:
+5. Replace the placeholders in `app/src/mfc.ts`:
    - `YOUR_CONTACT_FORM_UUID`
    - `YOUR_LEAD_FORM_UUID`
 
 Official reference: https://myformconnect.io/docs/getting-started
 
-## Run locally
+## Run locally (Angular app)
 
-- Open `index.html` directly, or serve the folder using any static server.
-- For localhost testing, enable **Allow Local Development** in your MyFormConnect Form Settings (then disable it before production).
+From this repo root:
+- `cd app`
+- `npm install`
+- `npm start`
 
-## Angular (framework source)
+For localhost testing, enable **Allow Local Development** in your MyFormConnect Form Settings (then disable it before production).
 
-See `framework-source/` for an Angular-style implementation example.
+## Build for GitHub Pages
+
+From `app/`:
+- `npm run build`
+- `npm run publish:ghpages`
+
+This publishes `app/dist/app/browser` to the repository root so the `gh-pages` branch serves the built site directly.
 
 ## GitHub Pages
 
